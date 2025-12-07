@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sticker Brand – Comic Edition</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #0056ff; /* Blue hero background */
+    overflow-x: hidden;
+    color: #fff;
+  }
+
+  /* Halftone comic dots */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url('https://www.transparenttextures.com/patterns/halftone.png');
+    opacity: 0.25;
+    pointer-events: none;
+  }
+
+  /* ⭐ NEW NAV BAR ⭐ */
+  .navbar {
+    width: 100%;
+    background: yellow;
+    border-bottom: 5px solid #000;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    font-family: "Bangers", cursive;
+    font-size: 28px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    text-shadow: 3px 3px 0 #000;
+  }
+
+  .navbar a {
+    color: #0056ff;
+    text-decoration: none;
+  }
+
+  .navbar a:hover {
+    transform: scale(1.1);
+    text-decoration: underline;
+  }
+
+  /* Comic Bursts */
+  .burst {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    background: yellow;
+    font-family: "Bangers", cursive;
+    font-size: 48px;
+    border: 5px solid #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-8deg);
+    animation: pow 3s infinite alternate ease-in-out;
+    text-shadow: 3px 3px 0px #000;
+    cursor: pointer;
+    z-index: 2;
+  }
+
+  .burst:active {
+    transform: scale(1.2);
+  }
+
+  @keyframes pow {
+    0% { transform: scale(1) rotate(-8deg); }
+    100% { transform: scale(1.15) rotate(8deg); }
+  }
+
+  .b1 { top: 18%; left: 5%; color: #0056ff; }
+  .b2 { bottom: 10%; right: 6%; color: #0056ff; }
+
+  /* Logo */
+  .logo {
+    display: block;
+    margin: 140px auto 10px auto; /* moved down due to nav */
+    width: 200px;
+    filter: drop-shadow(0 0 15px yellow);
+    animation: pop 1s ease;
+  }
+
+  @keyframes pop {
+    0% { transform: scale(0) rotate(-20deg); opacity: 0; }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+  }
+
+  h1 {
+    text-align: center;
+    font-family: "Bangers", cursive;
+    color: yellow;
+    font-size: 60px;
+    text-shadow: 4px 4px 0 #000;
+    letter-spacing: 3px;
+  }
+
+  .description {
+    max-width: 650px;
+    margin: auto;
+    padding: 20px;
+    background: yellow;
+    border: 4px solid #000;
+    color: #0056ff;
+    font-family: "Bangers", cursive;
+    font-size: 24px;
+    text-align: center;
+    transform: rotate(-2deg);
+    text-shadow: 2px 2px 0 #000;
+  }
+
+  /* Comic Panels */
+  .section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 900px;
+    margin: 90px auto;
+    padding: 20px;
+    background: white;
+    border: 5px solid #000;
+    box-shadow: 10px 10px 0 #000;
+    transform: rotate(-1deg);
+  }
+
+  .section img {
+    width: 270px;
+    border: 4px solid #000;
+    box-shadow: 6px 6px 0 #000;
+  }
+
+  .text-box h2 {
+    font-family: "Bangers", cursive;
+    font-size: 38px;
+    color: #0056ff;
+    text-shadow: 3px 3px 0 #000;
+  }
+
+  .text-box {
+    max-width: 400px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #000;
+    font-weight: 600;
+  }
+
+  .mirror {
+    flex-direction: row-reverse;
+    transform: rotate(1deg);
+  }
+
+  /* Footer Comic Style */
+  .footer {
+    background: yellow;
+    border-top: 6px solid #000;
+    text-align: center;
+    padding: 40px;
+    font-family: "Bangers", cursive;
+    font-size: 30px;
+    color: #0056ff;
+    text-shadow: 3px 3px 0 #000;
+  }
+
+  .footer b {
+    font-size: 45px;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ⭐ NAVIGATION BAR ⭐ -->
+<div class="navbar">
+  <a href="file:///E:/Jarvis/.html">Home</a>
+  <a href="file:///E:/Jarvis/bb.html">More about us!</a>
+</div>
+
+<!-- BAM & WOW -->
+<div class="burst b1">BAM!</div>
+<div class="burst b2">WOW!</div>
+
+<!-- Logo -->
+<img src="the-sticky-fingers-rolling-stones-tribute-removebg-preview.png" class="logo" alt="Sticker Brand Logo">
+
+<h1>Sticker Heroes</h1>
+
+<div class="description">
+  STICKERS THAT POP LIKE A COMIC PANEL COME TO LIFE!
+</div>
+
+<!-- Section 1 -->
+<div class="section">
+  <img src="sergdth.jpg" alt="Sample Sticker">
+  <div class="text-box">
+    <h2>Choose your sticker!</h2>
+    Level up your phone, laptop, water bottle, or anything you own — one sticker at a time.<br><br>
+    Price: Find out on the funfair itself!
+  </div>
+</div>
+
+<!-- Section 2 -->
+<div class="section mirror">
+  <img src="42a2d1aab9316eb8ed48b2740e069ef0.jpg" alt="Sample Sticker">
+  <div class="text-box">
+    <h2>Customize it!</h2>
+    Unique is the new normal — build your own sticker from scratch.<br><br>
+    Price: 1--> 800Ks, 2--> 1500Ks<br><br>
+    Size: MAX (2.5in X 3in)
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  <b>PRE-ORDER NOW!</b><br><br>
+  Gmail: <u>typeshi@gmail.com</u><br>
+  Discord: <u>typeshi#0000</u><br><br>  
+  Customized stickers made with care. Your privacy is our top priority—every design stays secure and just for you!
+</div>
+
+</body>
+</html>
